@@ -1,2 +1,4 @@
-# Real-Time-Thought-Driven-Scene-Creation
-An deep learning pipeline that reconstructs images from human thoughts by decoding fMRI brain activity using Vector Quantized-Variational Auto Encoder and regression models.
+# fMRI-Image-Recreation
+Re-creating a persons thoughts through fMRI readings and diffusion Models
+
+Dataset Link: https://drive.google.com/drive/u/0/folders/1OXuG108RMBdhQlST9W86ZPM2gCtvG6v4
